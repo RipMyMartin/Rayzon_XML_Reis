@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Rayzor-xml-Reis/1.0.0": {
+        "runtime": {
+          "Rayzor-xml-Reis.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Rayzor-xml-Reis/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

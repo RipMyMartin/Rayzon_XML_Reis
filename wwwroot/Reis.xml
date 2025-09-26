@@ -1,0 +1,425 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<XMLReis>
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="reisid.xsd"
+	<Reisid>
+		<Reis>
+			<Lend lennuk="LH5483" regiooni_kood="BD-5">
+				<Lennuk>
+					<Väljumine>Lufthansa</Väljumine>
+					<Sõit>SAS Scandinavian</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-06-27</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-05-12</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="SK9204" regiooni_kood="CA-SK">
+				<Lennuk>
+					<Väljumine>SAS Scandinavian</Väljumine>
+					<Sõit>Iberia</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-11-06</VäljumiseKuupaev>
+					<SõiduKuupaev>2024-12-31</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="DL1375" regiooni_kood="PG-NSB">
+				<Lennuk>
+					<Väljumine>Delta Air Lines</Väljumine>
+					<Sõit>All Nippon Airways</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-12-16</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-04-13</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="QR6265" regiooni_kood="CU-10">
+				<Lennuk>
+					<Väljumine>Qatar Airways</Väljumine>
+					<Sõit>Air New Zealand</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-06-14</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-01-17</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AC9854" regiooni_kood="US-IN">
+				<Lennuk>
+					<Väljumine>Air Canada</Väljumine>
+					<Sõit>Qatar Airways</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-07-29</VäljumiseKuupaev>
+					<SõiduKuupaev>2024-10-18</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="DL2731" regiooni_kood="GB-SCT">
+				<Lennuk>
+					<Väljumine>Delta Air Lines</Väljumine>
+					<Sõit>Qantas</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-09-21</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-09-01</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="EK6800" regiooni_kood="FJ-N">
+				<Lennuk>
+					<Väljumine>Emirates</Väljumine>
+					<Sõit>Lufthansa</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-11-27</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-07-21</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AI2223" regiooni_kood="VN-34">
+				<Lennuk>
+					<Väljumine>Air India</Väljumine>
+					<Sõit>Korean Air</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-05-23</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-02-09</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AI6387" regiooni_kood="KE-900">
+				<Lennuk>
+					<Väljumine>Air India</Väljumine>
+					<Sõit>Lufthansa</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-04-14</VäljumiseKuupaev>
+					<SõiduKuupaev>2024-12-17</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="LA7890" regiooni_kood="CF-HK">
+				<Lennuk>
+					<Väljumine>LATAM Airlines</Väljumine>
+					<Sõit>Alitalia</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-01-14</VäljumiseKuupaev>
+					<SõiduKuupaev>2024-11-03</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="WN8983" regiooni_kood="US-AK">
+				<Lennuk>
+					<Väljumine>Southwest Airlines</Väljumine>
+					<Sõit>All Nippon Airways</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-11-03</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-04-15</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AM9145" regiooni_kood="RU-KYA">
+				<Lennuk>
+					<Väljumine>Aeroméxico</Väljumine>
+					<Sõit>Korean Air</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-06-28</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-04-04</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="WN3613" regiooni_kood="US-NE">
+				<Lennuk>
+					<Väljumine>Southwest Airlines</Väljumine>
+					<Sõit>Cathay Pacific</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-03-26</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-04-01</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="QF6795" regiooni_kood="CN-51">
+				<Lennuk>
+					<Väljumine>Qantas</Väljumine>
+					<Sõit>Qantas</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-01-28</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-02-16</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="NZ4755" regiooni_kood="CN-51">
+				<Lennuk>
+					<Väljumine>Air New Zealand</Väljumine>
+					<Sõit>Avianca</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-05-24</VäljumiseKuupaev>
+					<SõiduKuupaev>2024-10-09</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AM8271" regiooni_kood="JP-01">
+				<Lennuk>
+					<Väljumine>Aeroméxico</Väljumine>
+					<Sõit>Air India</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-03-18</VäljumiseKuupaev>
+					<SõiduKuupaev>2024-11-14</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AZ2524" regiooni_kood="BS-MG">
+				<Lennuk>
+					<Väljumine>Alitalia</Väljumine>
+					<Sõit>Air New Zealand</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-11-25</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-09-14</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="KE7078" regiooni_kood="PG-WPD">
+				<Lennuk>
+					<Väljumine>Korean Air</Väljumine>
+					<Sõit>Lufthansa</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-05-27</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-07-04</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AC4071" regiooni_kood="IT-78">
+				<Lennuk>
+					<Väljumine>Air Canada</Väljumine>
+					<Sõit>Air India</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-07-22</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-08-30</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="SA3265" regiooni_kood="CD-BN">
+				<Lennuk>
+					<Väljumine>South African Airways</Väljumine>
+					<Sõit>SAS Scandinavian</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-02-03</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-04-28</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AZ1933" regiooni_kood="US-TX">
+				<Lennuk>
+					<Väljumine>Alitalia</Väljumine>
+					<Sõit>Ethiopian Airlines</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-08-09</VäljumiseKuupaev>
+					<SõiduKuupaev>2024-11-11</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="QR6450" regiooni_kood="CO-CAL">
+				<Lennuk>
+					<Väljumine>Qatar Airways</Väljumine>
+					<Sõit>Lufthansa</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-10-21</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-02-12</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AM9071" regiooni_kood="PH-AGN">
+				<Lennuk>
+					<Väljumine>Aeroméxico</Väljumine>
+					<Sõit>SAS Scandinavian</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-03-29</VäljumiseKuupaev>
+					<SõiduKuupaev>2024-10-09</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="SA7834" regiooni_kood="AO-HUI">
+				<Lennuk>
+					<Väljumine>South African Airways</Väljumine>
+					<Sõit>United Airlines</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-12-07</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-03-30</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="KE6811" regiooni_kood="TR-72">
+				<Lennuk>
+					<Väljumine>Korean Air</Väljumine>
+					<Sõit>Alitalia</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-11-08</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-04-02</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="SQ9539" regiooni_kood="YE-SD">
+				<Lennuk>
+					<Väljumine>Singapore Airlines</Väljumine>
+					<Sõit>Avianca</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-03-13</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-07-29</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AV9245" regiooni_kood="ZA-NP">
+				<Lennuk>
+					<Väljumine>Avianca</Väljumine>
+					<Sõit>Lufthansa</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-12-23</VäljumiseKuupaev>
+					<SõiduKuupaev>2024-11-19</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="QR2107" regiooni_kood="CD-KW">
+				<Lennuk>
+					<Väljumine>Qatar Airways</Väljumine>
+					<Sõit>Avianca</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2024-09-29</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-09-09</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AM7831" regiooni_kood="US-WI">
+				<Lennuk>
+					<Väljumine>Aeroméxico</Väljumine>
+					<Sõit>SAS Scandinavian</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-01-29</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-08-24</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+	<Reisid>
+		<Reis>
+			<Lend lennuk="AA8666" regiooni_kood="DE-BY">
+				<Lennuk>
+					<Väljumine>American Airlines</Väljumine>
+					<Sõit>Air New Zealand</Sõit>
+				</Lennuk>
+				<Kuupaevad>
+					<VäljumiseKuupaev>2025-01-23</VäljumiseKuupaev>
+					<SõiduKuupaev>2025-08-13</SõiduKuupaev>
+				</Kuupaevad>
+			</Lend>
+		</Reis>
+	</Reisid>
+</XMLReis>
